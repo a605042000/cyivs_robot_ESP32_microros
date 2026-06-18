@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "fishbot_interfaces__py",
+		"source" : "/home/pi/Downloads/fishbot_motion_control_microros-main/build/fishbot_interfaces__py"
+	}
+}

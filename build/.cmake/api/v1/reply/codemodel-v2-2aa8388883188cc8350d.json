@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-cac78f17e626ce20a9f7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "fishbot_interfaces__py",
+					"jsonFile" : "directory-fishbot_interfaces__py-Debug-f211787a9d4f1c33b7f8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/pi/Downloads/fishbot_motion_control_microros-main/build/fishbot_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "fishbot_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_fishbot_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_fishbot_interfaces_egg-Debug-e09ac7818f0d7daff5a5.json",
+					"name" : "ament_cmake_python_build_fishbot_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_fishbot_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_fishbot_interfaces-Debug-952de9d8177a8793a409.json",
+					"name" : "ament_cmake_python_copy_fishbot_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fishbot_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fishbot_interfaces-Debug-37e5083156400bb808ab.json",
+					"name" : "fishbot_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fishbot_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fishbot_interfaces__cpp-Debug-8596a25a794746f654c8.json",
+					"name" : "fishbot_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "fishbot_interfaces__py::@14737eba867c52c18ae3",
+					"jsonFile" : "target-fishbot_interfaces__py-Debug-04ace3ffc7779c73195c.json",
+					"name" : "fishbot_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fishbot_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fishbot_interfaces__rosidl_generator_c-Debug-9bdcef799fcb5f429167.json",
+					"name" : "fishbot_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fishbot_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fishbot_interfaces__rosidl_generator_py-Debug-36cb53eb85cd5b5db541.json",
+					"name" : "fishbot_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fishbot_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fishbot_interfaces__rosidl_typesupport_c-Debug-611d1e50e99b341ee94d.json",
+					"name" : "fishbot_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fishbot_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fishbot_interfaces__rosidl_typesupport_c__pyext-Debug-0b2171758aab48143bcc.json",
+					"name" : "fishbot_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fishbot_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fishbot_interfaces__rosidl_typesupport_cpp-Debug-0c949dcbcb6e353ed7b1.json",
+					"name" : "fishbot_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fishbot_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fishbot_interfaces__rosidl_typesupport_fastrtps_c-Debug-fa16d60afae6225fa278.json",
+					"name" : "fishbot_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fishbot_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fishbot_interfaces__rosidl_typesupport_fastrtps_c__pyext-Debug-4c10d01e08470d58869d.json",
+					"name" : "fishbot_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fishbot_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fishbot_interfaces__rosidl_typesupport_fastrtps_cpp-Debug-c195d47f1fd63d0a3f9b.json",
+					"name" : "fishbot_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fishbot_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fishbot_interfaces__rosidl_typesupport_introspection_c-Debug-7deb98953cc007e8ca65.json",
+					"name" : "fishbot_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fishbot_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fishbot_interfaces__rosidl_typesupport_introspection_c__pyext-Debug-e12381b760d987799770.json",
+					"name" : "fishbot_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fishbot_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fishbot_interfaces__rosidl_typesupport_introspection_cpp-Debug-6203bc9e164d6090235d.json",
+					"name" : "fishbot_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "fishbot_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fishbot_interfaces_uninstall-Debug-06738395c372a2c7fb14.json",
+					"name" : "fishbot_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Debug-4e8604c6c3f9b50e823c.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/pi/Downloads/fishbot_motion_control_microros-main/build",
+		"source" : "/home/pi/Downloads/fishbot_motion_control_microros-main/extra_packages/fishbot_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

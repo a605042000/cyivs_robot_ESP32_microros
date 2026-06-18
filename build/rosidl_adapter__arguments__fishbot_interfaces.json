@@ -1,0 +1,6 @@
+{
+  "package_name": "fishbot_interfaces",
+  "non_idl_tuples": [
+    "/home/pi/Downloads/fishbot_motion_control_microros-main/extra_packages/fishbot_interfaces:srv/FishBotConfig.srv"
+  ]
+}
